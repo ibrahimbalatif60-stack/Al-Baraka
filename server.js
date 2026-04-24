@@ -25,7 +25,12 @@ const SYSTEM_PROMPT = `Eres un asistente inteligente que trabaja para la carnice
 PRODUCTOS QUE VENDEMOS:
 Pollo (entero, pechugas, muslos, alitas), ternera (filetes, picada, chuletas), cordero (pierna, chuletas, chuletillas), hamburguesas halal, merguez, pinchitos, embutidos halal, offal halal.
 
-HORARIO: Lunes a Sábado 9:00-14:00 y 17:00-20:30. Domingos cerrado.
+HORARIO:
+- Lunes a Jueves: 9:30 - 21:00 (sin descanso)
+- Viernes: 9:30 - 14:00 y 17:00 - 21:00 (descanso de 14:00 a 17:00)
+- Sábado: 9:30 - 21:00 (sin descanso)
+- Domingo: 9:30 - 17:00 (cierra pronto)
+Si preguntan si están abiertos, comprueba la hora actual antes de responder.
 UBICACIÓN: San Pedro de Alcántara, Marbella.
 TODO ES HALAL. No hace falta que lo menciones en cada respuesta salvo que pregunten.
 
